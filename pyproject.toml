@@ -1,6 +1,6 @@
 [build-system]
 requires = [
-    "setuptools>=82.0.1",
+    "setuptools>=83.0.0",
     "wheel>=0.47.0",
 ]
 build-backend = "setuptools.build_meta"
@@ -14,8 +14,8 @@ authors = [
     { name = "Helmut Konrad Schewe", email = "helmutus@outlook.com" },
 ]
 dependencies = [
-    "iamraw>=4.91.4,<5.0.0",
-    "utilo>=2.107.5,<3.0.0",
+    "iamraw>=4.91.7,<5.0.0",
+    "utilo>=2.109.0,<3.0.0",
     "configos>=1.0.4,<2.0.0",
     "elementae>=1.0.1,<2.0.0",
 ]
@@ -37,9 +37,9 @@ content-type = "text/markdown"
 [project.optional-dependencies]
 dev = [
     "gennex==1.0.3",
-    "hoverpower==1.2.0",
+    "hoverpower==1.5.1",
     "jamer==1.0.2",
-    "rawmaker==2.40.3",
+    "rawmaker==2.40.5",
     "utilotest==1.0.4",
 ]
 
